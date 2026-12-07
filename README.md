@@ -180,7 +180,3 @@ requirements.txt           зависимости
 
 https://video-recording-of-violations-83y9c4mzjnxfk4lnexqiii.streamlit.app/
 
-
-## Автор
-
-Студент (укажите имя и группу).
