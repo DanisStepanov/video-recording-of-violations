@@ -175,7 +175,7 @@ requirements.txt           зависимости
 - Решение о нарушении принимает преподаватель по видеофрагменту: ошибки
   детектора и распознавания лиц возможны.
 
-![ОТСЫЛКА НА АВТОРА]([https://example.com](https://images.genius.com/3d257e6a8f4e7cbe9d73aaeb32e3d8b0.1000x563x1.png))
+![ОТСЫЛКА НА АВТОРА][https://example.com](https://images.genius.com/3d257e6a8f4e7cbe9d73aaeb32e3d8b0.1000x563x1.png)
 
 
 https://video-recording-of-violations-83y9c4mzjnxfk4lnexqiii.streamlit.app/
