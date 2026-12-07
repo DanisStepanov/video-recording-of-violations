@@ -177,5 +177,5 @@ requirements.txt           зависимости
 ![ОТСЫЛКА НА АВТОРА][https://example.com](https://images.genius.com/3d257e6a8f4e7cbe9d73aaeb32e3d8b0.1000x563x1.png)
 
 
-https://video-recording-of-violations-83y9c4mzjnxfk4lnexqiii.streamlit.app/
+[Ссылка на сайт](https://video-recording-of-violations-83y9c4mzjnxfk4lnexqiii.streamlit.app/)
 
